@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>الدراجات النارية</title>
+    <link rel="stylesheet" href="CSSproject.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo"> موقع الدراجات</div>
+            <div>
+                <a href="index.html">الرئيسية</a>
+                <a href="MOTORproject.html">الدراجات النارية</a>
+                <a href="electron.html">الدراجات الكهربائية</a>
+                <a href="bicycle.html">الدراجات الهوائية</a>
+                <a href="about.html">عنّا</a>
+                <a href="contact.html">تواصل معنا</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>الدراجات النارية</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="SUZUKi.jpeg" alt="نارية" onclick="openImage(this.src)">
+                <h3>SUZUKI GSXR1000 </h3>
+                <p> تصميم احترافي وسرعة خارقة وبسعر جيد <del>3500$</del>
+                <p> 2000$</p>
+                <button onclick="buyNow('SUZUKI GSXR1000')">شراء</button>
+            </div>
+            <div class="card">
+                <img src="honda.jpeg" alt="نارية" onclick="openImage(this.src)">
+                <h3>HONDA XL-2020</h3>
+                <p> تصميم احترافي وسرعة خارقة وبسعر جيد <del>3500$</del>
+                <p> 2000$</p>
+                </p>
+                <button onclick="buyNow('HONDA XL-2020')">شراء</button>
+            </div>
+            <div class="card">
+                <img src="bmwmotor.jpg" alt="نارية" onclick="openImage(this.src)">
+                <h3>BMW TF-550</h3>
+                <p> تصميم احترافي وسرعة خارقة وبسعر جيد <del>3500$</del>
+                <p> 2000$</p>
+                <button onclick="buyNow('BMW TF-550')">شراء</button>
+            </div>
+            <div class="card">
+                <img src="Kawasaki Ninja 300.jpg" alt="نارية" onclick="openImage(this.src)">
+                <h3>Kawasaki Ninja 300</h3>
+                <p> تصميم احترافي وسرعة خارقة وبسعر جيد <del>3500$</del>
+                <p> 2000$</p>
+                <button onclick="buyNow('Kawasaki Ninja 300')">شراء</button>
+            </div>
+            <div class="card">
+                <img src="marcds.jpg" alt="نارية" onclick="openImage(this.src)">
+                <h3>MACEDS</h3>
+                <p> تصميم احترافي وسرعة خارقة وبسعر جيد <del>3500$</del>
+                <p> 2000$</p>
+                <button onclick="buyNow('MACEDS')">شراء</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 موقع الدراجات</p>
+    </footer>
+    <div id="imageModal" class="modal">
+        <span onclick="closeModal()">&times;</span>
+        <img id="modalImg" src="" alt="صورة مكبرة">
+    </div>
+</body>
+
+
+</html>
